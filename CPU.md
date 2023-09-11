@@ -5,6 +5,8 @@ Processors come in a variety of speeds, measured in gigahertz (GHz). Hertz is a 
 The number of bits processed at one time is the processor's register size ([[word]]) Today's CPUs have register sizes of 64 or 128 bits.
 
 [[Threading Technology]] is used to increase processor efficiency.
+
+The CPU works in conjunction with the [[Chipsets]] on the motherboard.
 # Parts of the CPU
 
 ![[CPU diagram.png]]
