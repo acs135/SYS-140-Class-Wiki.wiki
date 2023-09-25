@@ -1,0 +1,5 @@
+- Storage devices are a non-volatile way to hold data.
+- Data can also be stored in the [[Cloud]].
+- [[Hard Drives]] are on of the most popular ways to store data.
+- [[SSD]]s are a popular, more reliable alternative to [[Hard Drives]].
+- [[Fault Tolerance]] is the ability to continue functioning after a hardware or software failure. Redundant array of independent disks ([[RAID]]) allows reading and writing to multiple disks for larger storage areas, better performance, and [[Fault Tolerance]].
