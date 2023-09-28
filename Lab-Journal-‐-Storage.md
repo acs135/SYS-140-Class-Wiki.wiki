@@ -1,1 +1,1 @@
-1. 22 TB for 289.99 [https://www.newegg.com/seagate-exos-x22-st22000nm001e-22tb/p/1Z4-002P-02HS7?Item=9SIA994JZ26813](link)
+1. 22 TB for 289.99 https://www.newegg.com/seagate-exos-x22-st22000nm001e-22tb/p/1Z4-002P-02HS7?Item=9SIA994JZ26813
