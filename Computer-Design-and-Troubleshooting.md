@@ -2,6 +2,7 @@ CAD/CAM and graphics design workstations:
 - Powerful multicore processor(s)
 - Maximum system RAM
 - High-end video cards with maximum video
+
 Gaming PCs:
 - Powerful multicore processor(s)
 - High-end video cards (maximum video RAM and specialized GPU)
