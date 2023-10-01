@@ -110,7 +110,8 @@ When a computer does not work properly, the technician's main goal is to return 
 The boot process
 - Frequently a hardware problem is detected during the power-on self-test (POST) executed by the BIOS/UEFI when the computer is first powered on.
 - Firmware → UEFI Boot Manager → Windows Boot Manager → Windows OS Loader → Operating System Kernal
-- POST checks out the hardware in a sequential order, and if it finds an error, the BIOS issues a beep and/or displays a numeric error code
+- POST checks out the hardware in a sequential order, and if it finds an error, the BIOS issues a beep and/or displays a numeric error code.  
+  
 To determine a device failure:
 - Build the computer outside the case
 - Start with only the power supply, motherboard, and speaker connected
