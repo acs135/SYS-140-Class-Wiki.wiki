@@ -119,6 +119,7 @@ To determine a device failure:
 - Verify the voltages from the power supply
 - If the fan turns and the voltages are correct, power down the system and add a video adapter and monitor to the system
 - If it does not work, place the video adapter in a different slot
-- If it still doesn't work swap out the video adapter
+- If it still doesn't work swap out the video adapter.  
+  
 Troubleshooting flowcharts can often be found in technical documentation.
 ![[Screenshot 2023-09-30 at 9.52.45 PM.png]]
