@@ -6,35 +6,43 @@ CAD/CAM and graphics design workstations:
 Gaming PCs:
 - Powerful multicore processor(s)
 - High-end video cards (maximum video RAM and specialized GPU)
-- High-end cooling
+- High-end cooling  
+  
 Audio/Video editing workstation
 - Specialized video card with maximum video RAM and GPU
 - Specialized audio (sound) card and speakers
-- Very fast and large-capacity hard drive
+- Very fast and large-capacity hard drive  
+  
 Virtualization Workstations
 - Maximum CPU cores
 - Maximum RAM
-- Multiple, fast, large-capacity hard drives
+- Multiple, fast, large-capacity hard drives  
+  
 Thin Client Workstations
 - Meets minimum system requirements for selected operating system
 - 1GB/s preferred network connectivity
-- Basic applications
+- Basic applications.  
+  
 Thick Client Workstations
 - Meets recommended hardware requirements for selected operating system
 - Meets recommended hardware and software requirements for running desktop applications
-- optional dual displays
+- optional dual displays.  
+  
 Home Theater PCs
 - Compact form factor case and motherboard with quiet case and power supply fans
 - Surround-sound audio ports
-- HDMI video output
+- HDMI video output.  
+  
 Home Servers
 - Multiple hard drives in a RAID array configuration
 - 1 GB/s (1000MBs) NIC
-- Medium to large case
+- Medium to large case.  
+  
 Industrial Computers
 - Meets recommended hardware requirements based on application installed
 - Optional enclosure for wet, dry, or outdoor requirements
-- Optional LCD enclosure for harsh, outdoor, public, high-traffic, or industrial environments
+- Optional LCD enclosure for harsh, outdoor, public, high-traffic, or industrial environments.  
+  
 Mobile Computers
 - Laptop, ultrabook, or tablet
 - Sufficient RAM
