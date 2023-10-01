@@ -53,35 +53,43 @@ Mobile Computers
 The motherboard, chipset, and CPU are all directly related to one another and should be designed in conjunction with one another
 - Choosing a processor involves selecting Intel or AMD
 - Determining how many processor cores you want
-- Selecting a specific model
+- Selecting a specific model.  
+  
 When comparing processors, you may also want to consider the nanotechnology used
 - Process technology length is measured in nanometers
 - Processors and chipsets created using the 14-nm or 22-nm technology can have more transistors in the same amount of space as the processors/chipsets created using the 32-nm or 45-nm technology.
-- The smaller the technology, the lower the heat produced, allowing some components, being cooler, to run faster
+- The smaller the technology, the lower the heat produced, allowing some components, being cooler, to run faster.  
+  
 The type of motherboard/chipset you have will dictate the type of memory supported
 - The maximum amount of memory supported by the motherboard
 - The memory speed that can be used
-- Compatibility requirements are a must when upgrading or replacing a motherboard must be paid attention too
+- Compatibility requirements are a must when upgrading or replacing a motherboard must be paid attention too.  
+  
 When selecting a power supply consider the following:
 - The size (form factor)
 - Total wattage for specific voltage levels
 - Number of connectors
 - Power efficiency
-- Some power supplies have detachable cables that connect between a power supply connector and a device connector
+- Some power supplies have detachable cables that connect between a power supply connector and a device connector.  
+  
 Cases can support multiple sizes of motherboards:
-- ATX, micro-ATX, BTX, ITX, mini-ITX, and so-on
+- ATX, micro-ATX, BTX, ITX, mini-ITX, and so-on.  
+  
 When adding, replacing, or building a storage subsystem, consider the following:
 - The customers needs
 - How long the customer plans on storing the data
-- How long the customer thinks the storage subsystem will be in use before being upgraded or replaced.
+- How long the customer thinks the storage subsystem will be in use before being upgraded or replaced.  
+  
 The audio subsystem:
 - Consists of the audio ports and speakers
 - Let the customer listen to speakers
-- Microphone
+- Microphone.  
+  
 Display Subsystem:
 - Size/aspect ratio
 - Number of displays
-- Type of display
+- Type of display.  
+  
 Mobility Design:
 - Laptops and ultrabooks frequently have external peripherals and few internal parts that can be upgraded
 - Tablets and smartphones have few or no internal upgradable components
