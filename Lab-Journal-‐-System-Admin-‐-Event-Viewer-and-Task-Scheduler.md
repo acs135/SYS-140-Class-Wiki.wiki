@@ -1,0 +1,2 @@
+1. Someone could use task scheduler to launch malware when certain things happen on the pc, such as certain programs open, on startup, and when the user connects to the internet.
+2. The event viewer can be used to go back and examine what was going on with the computer when the incident occurred.
